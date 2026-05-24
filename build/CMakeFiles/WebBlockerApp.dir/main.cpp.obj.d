@@ -1,5 +1,5 @@
 CMakeFiles/WebBlockerApp.dir/main.cpp.obj: \
- G:\Dev\Windows_App\WebBlockerCpp\main.cpp \
+ E:\Dev\Windows_App\WebBlockerCpp\main.cpp \
  C:/Qt/6.10.2/mingw_64/include/QtWidgets/QApplication \
  C:/Qt/6.10.2/mingw_64/include/QtWidgets/qapplication.h \
  C:/Qt/6.10.2/mingw_64/include/QtWidgets/qtwidgetsglobal.h \
@@ -383,7 +383,7 @@ CMakeFiles/WebBlockerApp.dir/main.cpp.obj: \
  C:/Qt/6.10.2/mingw_64/include/QtCore/qvarlengtharray.h \
  C:/Qt/6.10.2/mingw_64/include/QtCore/qalloc.h \
  C:/Qt/6.10.2/mingw_64/include/QtGui/qguiapplication_platform.h \
- G:\Dev\Windows_App\WebBlockerCpp\MainWindow.h \
+ E:\Dev\Windows_App\WebBlockerCpp\MainWindow.h \
  C:/Qt/6.10.2/mingw_64/include/QtWidgets/QMainWindow \
  C:/Qt/6.10.2/mingw_64/include/QtWidgets/qmainwindow.h \
  C:/Qt/6.10.2/mingw_64/include/QtWidgets/qwidget.h \
@@ -430,7 +430,7 @@ CMakeFiles/WebBlockerApp.dir/main.cpp.obj: \
  C:/Qt/6.10.2/mingw_64/include/QtWidgets/QPushButton \
  C:/Qt/6.10.2/mingw_64/include/QtWidgets/qpushbutton.h \
  C:/Qt/6.10.2/mingw_64/include/QtWidgets/qabstractbutton.h \
- G:\Dev\Windows_App\WebBlockerCpp\MonitorThread.h \
+ E:\Dev\Windows_App\WebBlockerCpp\MonitorThread.h \
  C:/Qt/6.10.2/mingw_64/include/QtCore/QThread \
  C:/Qt/6.10.2/mingw_64/include/QtCore/qthread.h \
  C:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/future \
@@ -463,4 +463,7 @@ CMakeFiles/WebBlockerApp.dir/main.cpp.obj: \
  C:/Qt/6.10.2/mingw_64/include/QtWidgets/QMenu \
  C:/Qt/6.10.2/mingw_64/include/QtWidgets/qmenu.h \
  C:/Qt/6.10.2/mingw_64/include/QtGui/QAction \
- C:/Qt/6.10.2/mingw_64/include/QtGui/qaction.h
+ C:/Qt/6.10.2/mingw_64/include/QtGui/qaction.h \
+ E:\Dev\Windows_App\WebBlockerCpp\KeywordSyncService.h \
+ C:/Qt/6.10.2/mingw_64/include/QtCore/QObject \
+ C:/Qt/6.10.2/mingw_64/include/QtCore/qobject.h

@@ -1,17 +1,17 @@
 {
 	"AUTOGEN_COMMAND_LINE_LENGTH_MAX" : 32000,
-	"BUILD_DIR" : "G:/Dev/Windows_App/WebBlockerCpp/build/WebBlockerApp_autogen",
-	"CMAKE_BINARY_DIR" : "G:/Dev/Windows_App/WebBlockerCpp/build",
-	"CMAKE_CURRENT_BINARY_DIR" : "G:/Dev/Windows_App/WebBlockerCpp/build",
-	"CMAKE_CURRENT_SOURCE_DIR" : "G:/Dev/Windows_App/WebBlockerCpp",
+	"BUILD_DIR" : "E:/Dev/Windows_App/WebBlockerCpp/build/WebBlockerApp_autogen",
+	"CMAKE_BINARY_DIR" : "E:/Dev/Windows_App/WebBlockerCpp/build",
+	"CMAKE_CURRENT_BINARY_DIR" : "E:/Dev/Windows_App/WebBlockerCpp/build",
+	"CMAKE_CURRENT_SOURCE_DIR" : "E:/Dev/Windows_App/WebBlockerCpp",
 	"CMAKE_EXECUTABLE" : "C:/Program Files/CMake/bin/cmake.exe",
 	"CMAKE_LIST_FILES" : 
 	[
-		"G:/Dev/Windows_App/WebBlockerCpp/CMakeLists.txt",
-		"G:/Dev/Windows_App/WebBlockerCpp/build/CMakeFiles/4.3.0/CMakeSystem.cmake",
+		"E:/Dev/Windows_App/WebBlockerCpp/CMakeLists.txt",
+		"E:/Dev/Windows_App/WebBlockerCpp/build/CMakeFiles/4.3.0/CMakeSystem.cmake",
 		"C:/Program Files/CMake/share/cmake-4.3/Modules/CMakeSystemSpecificInitialize.cmake",
 		"C:/Program Files/CMake/share/cmake-4.3/Modules/Platform/Windows-Initialize.cmake",
-		"G:/Dev/Windows_App/WebBlockerCpp/build/CMakeFiles/4.3.0/CMakeCXXCompiler.cmake",
+		"E:/Dev/Windows_App/WebBlockerCpp/build/CMakeFiles/4.3.0/CMakeCXXCompiler.cmake",
 		"C:/Program Files/CMake/share/cmake-4.3/Modules/CMakeSystemSpecificInformation.cmake",
 		"C:/Program Files/CMake/share/cmake-4.3/Modules/CMakeGenericSystem.cmake",
 		"C:/Program Files/CMake/share/cmake-4.3/Modules/CMakeInitializeConfigs.cmake",
@@ -24,7 +24,7 @@
 		"C:/Program Files/CMake/share/cmake-4.3/Modules/Compiler/CMakeCommonCompilerMacros.cmake",
 		"C:/Program Files/CMake/share/cmake-4.3/Modules/Platform/Windows-GNU-CXX.cmake",
 		"C:/Program Files/CMake/share/cmake-4.3/Modules/Platform/Windows-GNU.cmake",
-		"G:/Dev/Windows_App/WebBlockerCpp/build/CMakeFiles/4.3.0/CMakeRCCompiler.cmake",
+		"E:/Dev/Windows_App/WebBlockerCpp/build/CMakeFiles/4.3.0/CMakeRCCompiler.cmake",
 		"C:/Program Files/CMake/share/cmake-4.3/Modules/CMakeRCInformation.cmake",
 		"C:/Program Files/CMake/share/cmake-4.3/Modules/Platform/Windows-windres.cmake",
 		"C:/Program Files/CMake/share/cmake-4.3/Modules/Platform/Windows-GNU-CXX-ABI.cmake",
@@ -290,30 +290,36 @@
 		"C:/Qt/6.10.2/mingw_64/lib/cmake/Qt6Network/Qt6QTlsBackendOpenSSLPluginTargets-relwithdebinfo.cmake",
 		"C:/Qt/6.10.2/mingw_64/lib/cmake/Qt6Network/Qt6QTlsBackendOpenSSLPluginAdditionalTargetInfo.cmake",
 		"C:/Qt/6.10.2/mingw_64/lib/cmake/Qt6Network/Qt6NetworkVersionlessAliasTargets.cmake",
-		"G:/Dev/Windows_App/WebBlockerCpp/resources.qrc"
+		"E:/Dev/Windows_App/WebBlockerCpp/resources.qrc"
 	],
-	"CMAKE_SOURCE_DIR" : "G:/Dev/Windows_App/WebBlockerCpp",
+	"CMAKE_SOURCE_DIR" : "E:/Dev/Windows_App/WebBlockerCpp",
 	"CROSS_CONFIG" : false,
-	"DEP_FILE" : "G:/Dev/Windows_App/WebBlockerCpp/build/WebBlockerApp_autogen/deps",
+	"DEP_FILE" : "E:/Dev/Windows_App/WebBlockerCpp/build/WebBlockerApp_autogen/deps",
 	"DEP_FILE_RULE_NAME" : "WebBlockerApp_autogen/timestamp",
 	"HEADERS" : 
 	[
 		[
-			"G:/Dev/Windows_App/WebBlockerCpp/MainWindow.h",
+			"E:/Dev/Windows_App/WebBlockerCpp/KeywordSyncService.h",
+			"MU",
+			"EWIEGA46WW/moc_KeywordSyncService.cpp",
+			null
+		],
+		[
+			"E:/Dev/Windows_App/WebBlockerCpp/MainWindow.h",
 			"MU",
 			"EWIEGA46WW/moc_MainWindow.cpp",
 			null
 		],
 		[
-			"G:/Dev/Windows_App/WebBlockerCpp/MonitorThread.h",
+			"E:/Dev/Windows_App/WebBlockerCpp/MonitorThread.h",
 			"MU",
 			"EWIEGA46WW/moc_MonitorThread.cpp",
 			null
 		]
 	],
 	"HEADER_EXTENSIONS" : [ "h", "hh", "h++", "hm", "hpp", "hxx", "in", "txx" ],
-	"INCLUDE_DIR" : "G:/Dev/Windows_App/WebBlockerCpp/build/WebBlockerApp_autogen/include",
-	"MOC_COMPILATION_FILE" : "G:/Dev/Windows_App/WebBlockerCpp/build/WebBlockerApp_autogen/mocs_compilation.cpp",
+	"INCLUDE_DIR" : "E:/Dev/Windows_App/WebBlockerCpp/build/WebBlockerApp_autogen/include",
+	"MOC_COMPILATION_FILE" : "E:/Dev/Windows_App/WebBlockerCpp/build/WebBlockerApp_autogen/mocs_compilation.cpp",
 	"MOC_DEFINITIONS" : 
 	[
 		"MINGW_HAS_SECURE_API=1",
@@ -372,22 +378,23 @@
 		"-E",
 		"C:/Program Files/CMake/share/cmake-4.3/Modules/CMakeCXXCompilerABI.cpp"
 	],
-	"MOC_PREDEFS_FILE" : "G:/Dev/Windows_App/WebBlockerCpp/build/WebBlockerApp_autogen/moc_predefs.h",
+	"MOC_PREDEFS_FILE" : "E:/Dev/Windows_App/WebBlockerCpp/build/WebBlockerApp_autogen/moc_predefs.h",
 	"MOC_RELAXED_MODE" : false,
 	"MOC_SKIP" : [],
 	"MULTI_CONFIG" : false,
 	"PARALLEL" : 8,
-	"PARSE_CACHE_FILE" : "G:/Dev/Windows_App/WebBlockerCpp/build/CMakeFiles/WebBlockerApp_autogen.dir/ParseCache.txt",
+	"PARSE_CACHE_FILE" : "E:/Dev/Windows_App/WebBlockerCpp/build/CMakeFiles/WebBlockerApp_autogen.dir/ParseCache.txt",
 	"QT_MOC_EXECUTABLE" : "C:/Qt/6.10.2/mingw_64/bin/moc.exe",
 	"QT_UIC_EXECUTABLE" : "C:/Qt/6.10.2/mingw_64/bin/uic.exe",
 	"QT_VERSION_MAJOR" : 6,
 	"QT_VERSION_MINOR" : 10,
-	"SETTINGS_FILE" : "G:/Dev/Windows_App/WebBlockerCpp/build/CMakeFiles/WebBlockerApp_autogen.dir/AutogenUsed.txt",
+	"SETTINGS_FILE" : "E:/Dev/Windows_App/WebBlockerCpp/build/CMakeFiles/WebBlockerApp_autogen.dir/AutogenUsed.txt",
 	"SOURCES" : 
 	[
-		[ "G:/Dev/Windows_App/WebBlockerCpp/MainWindow.cpp", "MU", null ],
-		[ "G:/Dev/Windows_App/WebBlockerCpp/MonitorThread.cpp", "MU", null ],
-		[ "G:/Dev/Windows_App/WebBlockerCpp/main.cpp", "MU", null ]
+		[ "E:/Dev/Windows_App/WebBlockerCpp/KeywordSyncService.cpp", "MU", null ],
+		[ "E:/Dev/Windows_App/WebBlockerCpp/MainWindow.cpp", "MU", null ],
+		[ "E:/Dev/Windows_App/WebBlockerCpp/MonitorThread.cpp", "MU", null ],
+		[ "E:/Dev/Windows_App/WebBlockerCpp/main.cpp", "MU", null ]
 	],
 	"UIC_OPTIONS" : [],
 	"UIC_SEARCH_PATHS" : [],

@@ -1,6 +1,7 @@
-G:/Dev/Windows_App/WebBlockerCpp/build/WebBlockerApp_autogen/EWIEGA46WW/moc_MainWindow.cpp: G:/Dev/Windows_App/WebBlockerCpp/MainWindow.h \
-  G:/Dev/Windows_App/WebBlockerCpp/build/WebBlockerApp_autogen/moc_predefs.h \
+E:/Dev/Windows_App/WebBlockerCpp/build/WebBlockerApp_autogen/EWIEGA46WW/moc_MainWindow.cpp: E:/Dev/Windows_App/WebBlockerCpp/MainWindow.h \
+  E:/Dev/Windows_App/WebBlockerCpp/build/WebBlockerApp_autogen/moc_predefs.h \
   C:/Qt/6.10.2/mingw_64/include/QtCore/QMutex \
+  C:/Qt/6.10.2/mingw_64/include/QtCore/QObject \
   C:/Qt/6.10.2/mingw_64/include/QtCore/QString \
   C:/Qt/6.10.2/mingw_64/include/QtCore/QStringList \
   C:/Qt/6.10.2/mingw_64/include/QtCore/QThread \
@@ -435,4 +436,5 @@ G:/Dev/Windows_App/WebBlockerCpp/build/WebBlockerApp_autogen/EWIEGA46WW/moc_Main
   C:/Qt/Tools/mingw1310_64/x86_64-w64-mingw32/include/time.h \
   C:/Qt/Tools/mingw1310_64/x86_64-w64-mingw32/include/vadefs.h \
   C:/Qt/Tools/mingw1310_64/x86_64-w64-mingw32/include/wchar.h \
-  G:/Dev/Windows_App/WebBlockerCpp/MonitorThread.h
+  E:/Dev/Windows_App/WebBlockerCpp/KeywordSyncService.h \
+  E:/Dev/Windows_App/WebBlockerCpp/MonitorThread.h

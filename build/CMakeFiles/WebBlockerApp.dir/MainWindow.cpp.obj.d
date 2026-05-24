@@ -1,6 +1,6 @@
 CMakeFiles/WebBlockerApp.dir/MainWindow.cpp.obj: \
- G:\Dev\Windows_App\WebBlockerCpp\MainWindow.cpp \
- G:\Dev\Windows_App\WebBlockerCpp\MainWindow.h \
+ E:\Dev\Windows_App\WebBlockerCpp\MainWindow.cpp \
+ E:\Dev\Windows_App\WebBlockerCpp\MainWindow.h \
  C:/Qt/6.10.2/mingw_64/include/QtWidgets/QMainWindow \
  C:/Qt/6.10.2/mingw_64/include/QtWidgets/qmainwindow.h \
  C:/Qt/6.10.2/mingw_64/include/QtWidgets/qtwidgetsglobal.h \
@@ -417,7 +417,7 @@ CMakeFiles/WebBlockerApp.dir/MainWindow.cpp.obj: \
  C:/Qt/6.10.2/mingw_64/include/QtWidgets/QPushButton \
  C:/Qt/6.10.2/mingw_64/include/QtWidgets/qpushbutton.h \
  C:/Qt/6.10.2/mingw_64/include/QtWidgets/qabstractbutton.h \
- G:\Dev\Windows_App\WebBlockerCpp\MonitorThread.h \
+ E:\Dev\Windows_App\WebBlockerCpp\MonitorThread.h \
  C:/Qt/6.10.2/mingw_64/include/QtCore/QThread \
  C:/Qt/6.10.2/mingw_64/include/QtCore/qthread.h \
  C:/Qt/6.10.2/mingw_64/include/QtCore/qdeadlinetimer.h \
@@ -452,6 +452,9 @@ CMakeFiles/WebBlockerApp.dir/MainWindow.cpp.obj: \
  C:/Qt/6.10.2/mingw_64/include/QtWidgets/qmenu.h \
  C:/Qt/6.10.2/mingw_64/include/QtGui/QAction \
  C:/Qt/6.10.2/mingw_64/include/QtGui/qaction.h \
+ E:\Dev\Windows_App\WebBlockerCpp\KeywordSyncService.h \
+ C:/Qt/6.10.2/mingw_64/include/QtCore/QObject \
+ C:/Qt/6.10.2/mingw_64/include/QtCore/qobject.h \
  C:/Qt/6.10.2/mingw_64/include/QtWidgets/QVBoxLayout \
  C:/Qt/6.10.2/mingw_64/include/QtWidgets/qboxlayout.h \
  C:/Qt/6.10.2/mingw_64/include/QtWidgets/QHBoxLayout \
@@ -521,7 +524,6 @@ CMakeFiles/WebBlockerApp.dir/MainWindow.cpp.obj: \
  C:/Qt/6.10.2/mingw_64/include/QtCore/QList \
  C:/Qt/6.10.2/mingw_64/include/QtCore/qlist.h \
  C:/Qt/6.10.2/mingw_64/include/QtCore/QObject \
- C:/Qt/6.10.2/mingw_64/include/QtCore/qobject.h \
  C:/Qt/6.10.2/mingw_64/include/QtCore/QRect \
  C:/Qt/6.10.2/mingw_64/include/QtCore/qrect.h \
  C:/Qt/6.10.2/mingw_64/include/QtCore/QSize \
@@ -567,4 +569,8 @@ CMakeFiles/WebBlockerApp.dir/MainWindow.cpp.obj: \
  C:/Qt/6.10.2/mingw_64/include/QtGui/QIcon \
  C:/Qt/6.10.2/mingw_64/include/QtGui/qicon.h \
  C:/Qt/6.10.2/mingw_64/include/QtCore/QStandardPaths \
- C:/Qt/6.10.2/mingw_64/include/QtCore/qstandardpaths.h
+ C:/Qt/6.10.2/mingw_64/include/QtCore/qstandardpaths.h \
+ C:/Qt/6.10.2/mingw_64/include/QtCore/QSet \
+ C:/Qt/6.10.2/mingw_64/include/QtCore/qset.h \
+ C:/Qt/6.10.2/mingw_64/include/QtCore/QDebug \
+ C:/Qt/6.10.2/mingw_64/include/QtCore/qdebug.h

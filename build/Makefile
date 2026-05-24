@@ -56,10 +56,10 @@ RM = "C:\Program Files\CMake\bin\cmake.exe" -E rm -f
 EQUALS = =
 
 # The top-level source directory on which CMake was run.
-CMAKE_SOURCE_DIR = G:\Dev\Windows_App\WebBlockerCpp
+CMAKE_SOURCE_DIR = E:\Dev\Windows_App\WebBlockerCpp
 
 # The top-level build directory on which CMake was run.
-CMAKE_BINARY_DIR = G:\Dev\Windows_App\WebBlockerCpp\build
+CMAKE_BINARY_DIR = E:\Dev\Windows_App\WebBlockerCpp\build
 
 #=============================================================================
 # Targets provided globally by CMake.
@@ -86,9 +86,9 @@ rebuild_cache/fast: rebuild_cache
 
 # The main all target
 all: cmake_check_build_system
-	$(CMAKE_COMMAND) -E cmake_progress_start G:\Dev\Windows_App\WebBlockerCpp\build\CMakeFiles G:\Dev\Windows_App\WebBlockerCpp\build\\CMakeFiles\progress.marks
+	$(CMAKE_COMMAND) -E cmake_progress_start E:\Dev\Windows_App\WebBlockerCpp\build\CMakeFiles E:\Dev\Windows_App\WebBlockerCpp\build\\CMakeFiles\progress.marks
 	$(MAKE) $(MAKESILENT) -f CMakeFiles\Makefile2 all
-	$(CMAKE_COMMAND) -E cmake_progress_start G:\Dev\Windows_App\WebBlockerCpp\build\CMakeFiles 0
+	$(CMAKE_COMMAND) -E cmake_progress_start E:\Dev\Windows_App\WebBlockerCpp\build\CMakeFiles 0
 .PHONY : all
 
 # The main clean target
@@ -153,6 +153,30 @@ WebBlockerApp_autogen: cmake_check_build_system
 WebBlockerApp_autogen/fast:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles\WebBlockerApp_autogen.dir\build.make CMakeFiles/WebBlockerApp_autogen.dir/build
 .PHONY : WebBlockerApp_autogen/fast
+
+KeywordSyncService.obj: KeywordSyncService.cpp.obj
+.PHONY : KeywordSyncService.obj
+
+# target to build an object file
+KeywordSyncService.cpp.obj:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\WebBlockerApp.dir\build.make CMakeFiles/WebBlockerApp.dir/KeywordSyncService.cpp.obj
+.PHONY : KeywordSyncService.cpp.obj
+
+KeywordSyncService.i: KeywordSyncService.cpp.i
+.PHONY : KeywordSyncService.i
+
+# target to preprocess a source file
+KeywordSyncService.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\WebBlockerApp.dir\build.make CMakeFiles/WebBlockerApp.dir/KeywordSyncService.cpp.i
+.PHONY : KeywordSyncService.cpp.i
+
+KeywordSyncService.s: KeywordSyncService.cpp.s
+.PHONY : KeywordSyncService.s
+
+# target to generate assembly for a file
+KeywordSyncService.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\WebBlockerApp.dir\build.make CMakeFiles/WebBlockerApp.dir/KeywordSyncService.cpp.s
+.PHONY : KeywordSyncService.cpp.s
 
 MainWindow.obj: MainWindow.cpp.obj
 .PHONY : MainWindow.obj
@@ -293,6 +317,9 @@ help:
 	@echo ... WebBlockerApp_autogen
 	@echo ... WebBlockerApp_autogen_timestamp_deps
 	@echo ... WebBlockerApp
+	@echo ... KeywordSyncService.obj
+	@echo ... KeywordSyncService.i
+	@echo ... KeywordSyncService.s
 	@echo ... MainWindow.obj
 	@echo ... MainWindow.i
 	@echo ... MainWindow.s

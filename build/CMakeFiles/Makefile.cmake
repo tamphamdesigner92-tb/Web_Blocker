@@ -220,11 +220,11 @@ set(CMAKE_MAKEFILE_DEPENDS
   "C:/Qt/6.10.2/mingw_64/lib/cmake/Qt6WidgetsTools/Qt6WidgetsToolsTargets-relwithdebinfo.cmake"
   "C:/Qt/6.10.2/mingw_64/lib/cmake/Qt6WidgetsTools/Qt6WidgetsToolsTargets.cmake"
   "C:/Qt/6.10.2/mingw_64/lib/cmake/Qt6WidgetsTools/Qt6WidgetsToolsVersionlessTargets.cmake"
-  "G:/Dev/Windows_App/WebBlockerCpp/CMakeLists.txt"
+  "E:/Dev/Windows_App/WebBlockerCpp/CMakeLists.txt"
   "CMakeFiles/4.3.0/CMakeCXXCompiler.cmake"
   "CMakeFiles/4.3.0/CMakeRCCompiler.cmake"
   "CMakeFiles/4.3.0/CMakeSystem.cmake"
-  "G:/Dev/Windows_App/WebBlockerCpp/resources.qrc"
+  "E:/Dev/Windows_App/WebBlockerCpp/resources.qrc"
   )
 
 # The corresponding makefile is:

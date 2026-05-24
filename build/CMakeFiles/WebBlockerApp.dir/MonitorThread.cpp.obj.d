@@ -1,6 +1,6 @@
 CMakeFiles/WebBlockerApp.dir/MonitorThread.cpp.obj: \
- G:\Dev\Windows_App\WebBlockerCpp\MonitorThread.cpp \
- G:\Dev\Windows_App\WebBlockerCpp\MonitorThread.h \
+ E:\Dev\Windows_App\WebBlockerCpp\MonitorThread.cpp \
+ E:\Dev\Windows_App\WebBlockerCpp\MonitorThread.h \
  C:/Qt/6.10.2/mingw_64/include/QtCore/QThread \
  C:/Qt/6.10.2/mingw_64/include/QtCore/qthread.h \
  C:/Qt/6.10.2/mingw_64/include/QtCore/qobject.h \

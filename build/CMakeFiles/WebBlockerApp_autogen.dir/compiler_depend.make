@@ -41,6 +41,7 @@ WebBlockerApp_autogen/timestamp: C:/Program\ Files/CMake/bin/cmake.exe \
   C:/Program\ Files/CMake/share/cmake-4.3/Modules/Platform/Windows.cmake \
   C:/Program\ Files/CMake/share/cmake-4.3/Modules/Platform/WindowsPaths.cmake \
   C:/Qt/6.10.2/mingw_64/include/QtCore/QMutex \
+  C:/Qt/6.10.2/mingw_64/include/QtCore/QObject \
   C:/Qt/6.10.2/mingw_64/include/QtCore/QString \
   C:/Qt/6.10.2/mingw_64/include/QtCore/QStringList \
   C:/Qt/6.10.2/mingw_64/include/QtCore/QThread \
@@ -650,17 +651,19 @@ WebBlockerApp_autogen/timestamp: C:/Program\ Files/CMake/bin/cmake.exe \
   C:/Qt/Tools/mingw1310_64/x86_64-w64-mingw32/include/time.h \
   C:/Qt/Tools/mingw1310_64/x86_64-w64-mingw32/include/vadefs.h \
   C:/Qt/Tools/mingw1310_64/x86_64-w64-mingw32/include/wchar.h \
-  G:/Dev/Windows_App/WebBlockerCpp/CMakeLists.txt \
-  G:/Dev/Windows_App/WebBlockerCpp/MainWindow.cpp \
-  G:/Dev/Windows_App/WebBlockerCpp/MainWindow.h \
-  G:/Dev/Windows_App/WebBlockerCpp/MonitorThread.cpp \
-  G:/Dev/Windows_App/WebBlockerCpp/MonitorThread.h \
+  E:/Dev/Windows_App/WebBlockerCpp/CMakeLists.txt \
+  E:/Dev/Windows_App/WebBlockerCpp/KeywordSyncService.cpp \
+  E:/Dev/Windows_App/WebBlockerCpp/KeywordSyncService.h \
+  E:/Dev/Windows_App/WebBlockerCpp/MainWindow.cpp \
+  E:/Dev/Windows_App/WebBlockerCpp/MainWindow.h \
+  E:/Dev/Windows_App/WebBlockerCpp/MonitorThread.cpp \
+  E:/Dev/Windows_App/WebBlockerCpp/MonitorThread.h \
   CMakeFiles/4.3.0/CMakeCXXCompiler.cmake \
   CMakeFiles/4.3.0/CMakeRCCompiler.cmake \
   CMakeFiles/4.3.0/CMakeSystem.cmake \
   WebBlockerApp_autogen/moc_predefs.h \
-  G:/Dev/Windows_App/WebBlockerCpp/main.cpp \
-  G:/Dev/Windows_App/WebBlockerCpp/resources.qrc
+  E:/Dev/Windows_App/WebBlockerCpp/main.cpp \
+  E:/Dev/Windows_App/WebBlockerCpp/resources.qrc
 
 
 C:/Qt/6.10.2/mingw_64/include/QtCore/qarraydatapointer.h:
@@ -809,8 +812,6 @@ C:/Program\ Files/CMake/share/cmake-4.3/Modules/FindThreads.cmake:
 
 C:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/bits/functional_hash.h:
 
-G:/Dev/Windows_App/WebBlockerCpp/resources.qrc:
-
 C:/Qt/6.10.2/mingw_64/include/QtCore/q20iterator.h:
 
 C:/Qt/6.10.2/mingw_64/lib/cmake/Qt6Network/Qt6QTlsBackendCertOnlyPluginTargets.cmake:
@@ -885,17 +886,21 @@ C:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/ext/type_
 
 C:/Qt/6.10.2/mingw_64/include/QtCore/qfunctionaltools_impl.h:
 
-C:/Qt/6.10.2/mingw_64/include/QtCore/qbytearray.h:
-
-C:/Program\ Files/CMake/share/cmake-4.3/Modules/Platform/WindowsPaths.cmake:
-
-C:/Qt/6.10.2/mingw_64/lib/cmake/Qt6Gui/Qt6GuiConfigVersionImpl.cmake:
-
 C:/Qt/6.10.2/mingw_64/include/QtCore/q20functional.h:
 
 C:/Qt/6.10.2/mingw_64/include/QtCore/QStringList:
 
 C:/Qt/6.10.2/mingw_64/lib/cmake/Qt6EntryPointPrivate/Qt6EntryPointPrivateConfigVersionImpl.cmake:
+
+C:/Program\ Files/CMake/share/cmake-4.3/Modules/Platform/WindowsPaths.cmake:
+
+C:/Qt/6.10.2/mingw_64/include/QtCore/qbytearray.h:
+
+C:/Qt/6.10.2/mingw_64/lib/cmake/Qt6Gui/Qt6GuiConfigVersionImpl.cmake:
+
+C:/Qt/6.10.2/mingw_64/lib/cmake/Qt6Network/Qt6QNLMNIPluginAdditionalTargetInfo.cmake:
+
+C:/Qt/6.10.2/mingw_64/include/QtCore/QObject:
 
 C:/Qt/6.10.2/mingw_64/include/QtCore/q20memory.h:
 
@@ -1089,6 +1094,8 @@ C:/Qt/6.10.2/mingw_64/include/QtCore/qnumeric.h:
 
 C:/Qt/6.10.2/mingw_64/include/QtCore/qobject.h:
 
+E:/Dev/Windows_App/WebBlockerCpp/KeywordSyncService.h:
+
 C:/Qt/6.10.2/mingw_64/lib/cmake/Qt6/QtPublicDependencyHelpers.cmake:
 
 C:/Qt/6.10.2/mingw_64/include/QtCore/qobject_impl.h:
@@ -1178,6 +1185,8 @@ C:/Qt/6.10.2/mingw_64/include/QtCore/qtclasshelpermacros.h:
 C:/Qt/6.10.2/mingw_64/include/QtCore/qstringtokenizer.h:
 
 C:/Qt/6.10.2/mingw_64/include/QtGui/qbrush.h:
+
+E:/Dev/Windows_App/WebBlockerCpp/MonitorThread.cpp:
 
 C:/Qt/6.10.2/mingw_64/include/QtCore/qstringview.h:
 
@@ -1296,8 +1305,6 @@ C:/Qt/6.10.2/mingw_64/lib/cmake/Qt6Gui/Qt6GuiConfig.cmake:
 C:/Qt/6.10.2/mingw_64/include/QtGui/qbitmap.h:
 
 C:/Qt/6.10.2/mingw_64/include/QtGui/qcolor.h:
-
-G:/Dev/Windows_App/WebBlockerCpp/main.cpp:
 
 C:/Qt/6.10.2/mingw_64/include/QtGui/qfont.h:
 
@@ -1425,6 +1432,8 @@ C:/Qt/6.10.2/mingw_64/include/QtWidgets/qlistview.h:
 
 C:/Qt/6.10.2/mingw_64/include/QtWidgets/qlistwidget.h:
 
+E:/Dev/Windows_App/WebBlockerCpp/main.cpp:
+
 C:/Qt/6.10.2/mingw_64/include/QtWidgets/qmainwindow.h:
 
 C:/Qt/6.10.2/mingw_64/include/QtWidgets/qmenu.h:
@@ -1458,6 +1467,8 @@ C:/Qt/6.10.2/mingw_64/include/QtWidgets/qtwidgetsexports.h:
 C:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/bits/stl_list.h:
 
 C:/Qt/6.10.2/mingw_64/include/QtWidgets/qtwidgetsglobal.h:
+
+E:/Dev/Windows_App/WebBlockerCpp/MainWindow.h:
 
 C:/Qt/6.10.2/mingw_64/include/QtWidgets/qwidget.h:
 
@@ -1506,6 +1517,8 @@ C:/Qt/6.10.2/mingw_64/lib/cmake/Qt6GuiTools/Qt6GuiToolsTargets-relwithdebinfo.cm
 C:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/bits/utility.h:
 
 C:/Qt/6.10.2/mingw_64/lib/cmake/Qt6/QtPublicCMakeVersionHelpers.cmake:
+
+E:/Dev/Windows_App/WebBlockerCpp/KeywordSyncService.cpp:
 
 C:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/bits/stl_numeric.h:
 
@@ -1685,8 +1698,6 @@ C:/Qt/6.10.2/mingw_64/lib/cmake/Qt6Network/Qt6NetworkTargets-relwithdebinfo.cmak
 
 C:/Qt/6.10.2/mingw_64/lib/cmake/Qt6Network/Qt6NetworkTargets.cmake:
 
-C:/Qt/6.10.2/mingw_64/lib/cmake/Qt6Network/Qt6QNLMNIPluginAdditionalTargetInfo.cmake:
-
 C:/Qt/6.10.2/mingw_64/lib/cmake/Qt6Network/Qt6QNLMNIPluginConfig.cmake:
 
 C:/Qt/6.10.2/mingw_64/lib/cmake/Qt6Network/Qt6QNLMNIPluginTargets.cmake:
@@ -1797,8 +1808,6 @@ C:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/bits/spec
 
 C:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/bits/std_abs.h:
 
-G:/Dev/Windows_App/WebBlockerCpp/MainWindow.cpp:
-
 C:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/bits/std_mutex.h:
 
 C:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/bits/stl_heap.h:
@@ -1836,8 +1845,6 @@ C:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/cctype:
 C:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/cerrno:
 
 C:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/climits:
-
-G:/Dev/Windows_App/WebBlockerCpp/MonitorThread.cpp:
 
 C:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/cmath:
 
@@ -1975,10 +1982,12 @@ C:/Qt/Tools/mingw1310_64/x86_64-w64-mingw32/include/swprintf.inl:
 
 C:/Qt/Tools/mingw1310_64/x86_64-w64-mingw32/include/wchar.h:
 
-G:/Dev/Windows_App/WebBlockerCpp/CMakeLists.txt:
+E:/Dev/Windows_App/WebBlockerCpp/CMakeLists.txt:
 
-G:/Dev/Windows_App/WebBlockerCpp/MainWindow.h:
+E:/Dev/Windows_App/WebBlockerCpp/MainWindow.cpp:
 
-G:/Dev/Windows_App/WebBlockerCpp/MonitorThread.h:
+E:/Dev/Windows_App/WebBlockerCpp/MonitorThread.h:
 
 WebBlockerApp_autogen/moc_predefs.h:
+
+E:/Dev/Windows_App/WebBlockerCpp/resources.qrc:

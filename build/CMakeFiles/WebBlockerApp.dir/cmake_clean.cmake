@@ -1,4 +1,6 @@
 file(REMOVE_RECURSE
+  "CMakeFiles/WebBlockerApp.dir/KeywordSyncService.cpp.obj"
+  "CMakeFiles/WebBlockerApp.dir/KeywordSyncService.cpp.obj.d"
   "CMakeFiles/WebBlockerApp.dir/MainWindow.cpp.obj"
   "CMakeFiles/WebBlockerApp.dir/MainWindow.cpp.obj.d"
   "CMakeFiles/WebBlockerApp.dir/MonitorThread.cpp.obj"

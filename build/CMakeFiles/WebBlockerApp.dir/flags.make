@@ -11,7 +11,7 @@ CXX_FLAGS = -std=gnu++17
 
 RC_DEFINES = -DMINGW_HAS_SECURE_API=1 -DQT_CORE_LIB -DQT_GUI_LIB -DQT_NEEDS_QMAIN -DQT_NETWORK_LIB -DQT_NO_DEBUG -DQT_WIDGETS_LIB -DUNICODE -DWIN32 -DWIN64 -D_ENABLE_EXTENDED_ALIGNED_STORAGE -D_UNICODE -D_WIN64
 
-RC_INCLUDES = -I G:\Dev\Windows_App\WebBlockerCpp\build\WebBlockerApp_autogen\include -I C:\Qt\6.10.2\mingw_64\include\QtWidgets -I C:\Qt\6.10.2\mingw_64\include -I C:\Qt\6.10.2\mingw_64\include\QtCore -I C:\Qt\6.10.2\mingw_64\mkspecs\win32-g++ -I C:\Qt\6.10.2\mingw_64\include\QtGui -I C:\Qt\6.10.2\mingw_64\include\QtNetwork
+RC_INCLUDES = -I E:\Dev\Windows_App\WebBlockerCpp\build\WebBlockerApp_autogen\include -I C:\Qt\6.10.2\mingw_64\include\QtWidgets -I C:\Qt\6.10.2\mingw_64\include -I C:\Qt\6.10.2\mingw_64\include\QtCore -I C:\Qt\6.10.2\mingw_64\mkspecs\win32-g++ -I C:\Qt\6.10.2\mingw_64\include\QtGui -I C:\Qt\6.10.2\mingw_64\include\QtNetwork
 
 RC_FLAGS = 
 

@@ -17,6 +17,8 @@
 #include <QRandomGenerator>
 #include <QIcon>
 #include <QStandardPaths>
+#include <QSet>
+#include <QDebug>
 
 MainWindow::MainWindow(QWidget *parent) : QMainWindow(parent), isBlockingActive(true) {
     setWindowTitle("Trình Chặn Web An Toàn");
@@ -42,6 +44,13 @@ MainWindow::MainWindow(QWidget *parent) : QMainWindow(parent), isBlockingActive(
     connect(monitorThread, &MonitorThread::violationDetected, this, &MainWindow::handleViolation);
     
     monitorThread->start();
+
+    keywordSyncService = new KeywordSyncService(this);
+    connect(keywordSyncService, &KeywordSyncService::syncSucceeded,
+            this, &MainWindow::onKeywordSyncSucceeded);
+    connect(keywordSyncService, &KeywordSyncService::syncFailed,
+            this, &MainWindow::onKeywordSyncFailed);
+    keywordSyncService->startSync();
 }
 
 MainWindow::~MainWindow() {
@@ -134,11 +143,13 @@ void MainWindow::loadConfig() {
         for (const QJsonValue &val : kwArray) {
             keywordsList.append(val.toString());
         }
+        keywordsList = normalizeAndDedupe(keywordsList);
         file.close();
     } else {
         // Mặc định nếu chạy lần đầu (chưa có file sys_core.dat)
         password = "123";
         keywordsList << "thien dia" << "jav" << "viet69" << "lauxanh" << "vlxx";
+        keywordsList = normalizeAndDedupe(keywordsList);
     }
 }
 
@@ -194,7 +205,7 @@ void MainWindow::addKeyword() {
 
     // 3. Duyệt qua từng từ khóa vừa được cắt ra
     for (QString kw : newKeywords) {
-        kw = kw.trimmed(); // Xóa khoảng trắng ở 2 đầu (VD: " jav " -> "jav")
+        kw = kw.trimmed().toLower(); // Chuẩn hóa nhất quán với danh sách đồng bộ
         
         // Kiểm tra điều kiện: Từ khóa không rỗng và chưa tồn tại trong danh sách
         if (!kw.isEmpty() && !keywordsList.contains(kw)) {
@@ -229,6 +240,29 @@ void MainWindow::removeKeyword() {
     
     saveConfig();
     monitorThread->setKeywords(keywordsList);
+}
+
+void MainWindow::onKeywordSyncSucceeded(const QStringList &remoteKeywords) {
+    QStringList merged = keywordsList;
+    merged.append(remoteKeywords);
+    merged = normalizeAndDedupe(merged);
+
+    if (merged == keywordsList) {
+        qDebug() << "Keyword sync: no changes after merge";
+        return;
+    }
+
+    keywordsList = merged;
+    kwList->clear();
+    kwList->addItems(keywordsList);
+    monitorThread->setKeywords(keywordsList);
+    saveConfig();
+
+    qDebug() << "Keyword sync: local list updated to" << keywordsList.size() << "keywords";
+}
+
+void MainWindow::onKeywordSyncFailed(const QString &errorMessage) {
+    qDebug() << "Keyword sync fallback to local list:" << errorMessage;
 }
 
 void MainWindow::handleViolation(const QString &url) {
@@ -351,4 +385,20 @@ QString MainWindow::getConfigPath() {
         dir.mkpath("."); // Tạo thư mục nếu chưa có
     }
     return dir.filePath("sys_core.dat"); // Đổi đuôi thành .dat ngụy trang
+}
+
+QStringList MainWindow::normalizeAndDedupe(const QStringList &keywords) const {
+    QStringList normalized;
+    QSet<QString> seen;
+
+    for (QString keyword : keywords) {
+        keyword = keyword.trimmed().toLower();
+        if (keyword.isEmpty() || seen.contains(keyword)) {
+            continue;
+        }
+        seen.insert(keyword);
+        normalized.append(keyword);
+    }
+
+    return normalized;
 }

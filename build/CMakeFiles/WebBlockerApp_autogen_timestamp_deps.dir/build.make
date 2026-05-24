@@ -52,10 +52,10 @@ RM = "C:\Program Files\CMake\bin\cmake.exe" -E rm -f
 EQUALS = =
 
 # The top-level source directory on which CMake was run.
-CMAKE_SOURCE_DIR = G:\Dev\Windows_App\WebBlockerCpp
+CMAKE_SOURCE_DIR = E:\Dev\Windows_App\WebBlockerCpp
 
 # The top-level build directory on which CMake was run.
-CMAKE_BINARY_DIR = G:\Dev\Windows_App\WebBlockerCpp\build
+CMAKE_BINARY_DIR = E:\Dev\Windows_App\WebBlockerCpp\build
 
 # Utility rule file for WebBlockerApp_autogen_timestamp_deps.
 
@@ -80,6 +80,6 @@ CMakeFiles/WebBlockerApp_autogen_timestamp_deps.dir/clean:
 .PHONY : CMakeFiles/WebBlockerApp_autogen_timestamp_deps.dir/clean
 
 CMakeFiles/WebBlockerApp_autogen_timestamp_deps.dir/depend:
-	$(CMAKE_COMMAND) -E cmake_depends "MinGW Makefiles" G:\Dev\Windows_App\WebBlockerCpp G:\Dev\Windows_App\WebBlockerCpp G:\Dev\Windows_App\WebBlockerCpp\build G:\Dev\Windows_App\WebBlockerCpp\build G:\Dev\Windows_App\WebBlockerCpp\build\CMakeFiles\WebBlockerApp_autogen_timestamp_deps.dir\DependInfo.cmake "--color=$(COLOR)" WebBlockerApp_autogen_timestamp_deps
+	$(CMAKE_COMMAND) -E cmake_depends "MinGW Makefiles" E:\Dev\Windows_App\WebBlockerCpp E:\Dev\Windows_App\WebBlockerCpp E:\Dev\Windows_App\WebBlockerCpp\build E:\Dev\Windows_App\WebBlockerCpp\build E:\Dev\Windows_App\WebBlockerCpp\build\CMakeFiles\WebBlockerApp_autogen_timestamp_deps.dir\DependInfo.cmake "--color=$(COLOR)" WebBlockerApp_autogen_timestamp_deps
 .PHONY : CMakeFiles/WebBlockerApp_autogen_timestamp_deps.dir/depend
 

@@ -17,6 +17,8 @@ set(PROJECT_SOURCES
     main.cpp
     MainWindow.cpp
     MainWindow.h
+    KeywordSyncService.cpp
+    KeywordSyncService.h
     MonitorThread.cpp
     MonitorThread.h
     app_icon.rc

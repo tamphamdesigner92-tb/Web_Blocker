@@ -52,10 +52,10 @@ RM = "C:\Program Files\CMake\bin\cmake.exe" -E rm -f
 EQUALS = =
 
 # The top-level source directory on which CMake was run.
-CMAKE_SOURCE_DIR = G:\Dev\Windows_App\WebBlockerCpp
+CMAKE_SOURCE_DIR = E:\Dev\Windows_App\WebBlockerCpp
 
 # The top-level build directory on which CMake was run.
-CMAKE_BINARY_DIR = G:\Dev\Windows_App\WebBlockerCpp\build
+CMAKE_BINARY_DIR = E:\Dev\Windows_App\WebBlockerCpp\build
 
 # Include any dependencies generated for this target.
 include CMakeFiles/WebBlockerApp.dir/depend.make
@@ -71,17 +71,17 @@ include CMakeFiles/WebBlockerApp.dir/flags.make
 WebBlockerApp_autogen/timestamp: C:/Qt/6.10.2/mingw_64/bin/moc.exe
 WebBlockerApp_autogen/timestamp: C:/Qt/6.10.2/mingw_64/bin/uic.exe
 WebBlockerApp_autogen/timestamp: CMakeFiles/WebBlockerApp.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir=G:\Dev\Windows_App\WebBlockerCpp\build\CMakeFiles --progress-num=$(CMAKE_PROGRESS_1) "Automatic MOC and UIC for target WebBlockerApp"
-	"C:\Program Files\CMake\bin\cmake.exe" -E cmake_autogen G:/Dev/Windows_App/WebBlockerCpp/build/CMakeFiles/WebBlockerApp_autogen.dir/AutogenInfo.json ""
-	"C:\Program Files\CMake\bin\cmake.exe" -E touch G:/Dev/Windows_App/WebBlockerCpp/build/WebBlockerApp_autogen/timestamp
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir=E:\Dev\Windows_App\WebBlockerCpp\build\CMakeFiles --progress-num=$(CMAKE_PROGRESS_1) "Automatic MOC and UIC for target WebBlockerApp"
+	"C:\Program Files\CMake\bin\cmake.exe" -E cmake_autogen E:/Dev/Windows_App/WebBlockerCpp/build/CMakeFiles/WebBlockerApp_autogen.dir/AutogenInfo.json ""
+	"C:\Program Files\CMake\bin\cmake.exe" -E touch E:/Dev/Windows_App/WebBlockerCpp/build/WebBlockerApp_autogen/timestamp
 
-WebBlockerApp_autogen/EWIEGA46WW/qrc_resources.cpp: G:/Dev/Windows_App/WebBlockerCpp/resources.qrc
+WebBlockerApp_autogen/EWIEGA46WW/qrc_resources.cpp: E:/Dev/Windows_App/WebBlockerCpp/resources.qrc
 WebBlockerApp_autogen/EWIEGA46WW/qrc_resources.cpp: CMakeFiles/WebBlockerApp_autogen.dir/AutoRcc_resources_EWIEGA46WW_Info.json
-WebBlockerApp_autogen/EWIEGA46WW/qrc_resources.cpp: G:/Dev/Windows_App/WebBlockerCpp/icon.ico
+WebBlockerApp_autogen/EWIEGA46WW/qrc_resources.cpp: E:/Dev/Windows_App/WebBlockerCpp/icon.ico
 WebBlockerApp_autogen/EWIEGA46WW/qrc_resources.cpp: C:/Qt/6.10.2/mingw_64/bin/rcc.exe
 WebBlockerApp_autogen/EWIEGA46WW/qrc_resources.cpp: C:/Qt/6.10.2/mingw_64/bin/rcc.exe
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir=G:\Dev\Windows_App\WebBlockerCpp\build\CMakeFiles --progress-num=$(CMAKE_PROGRESS_2) "Automatic RCC for resources.qrc"
-	"C:\Program Files\CMake\bin\cmake.exe" -E cmake_autorcc G:/Dev/Windows_App/WebBlockerCpp/build/CMakeFiles/WebBlockerApp_autogen.dir/AutoRcc_resources_EWIEGA46WW_Info.json 
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir=E:\Dev\Windows_App\WebBlockerCpp\build\CMakeFiles --progress-num=$(CMAKE_PROGRESS_2) "Automatic RCC for resources.qrc"
+	"C:\Program Files\CMake\bin\cmake.exe" -E cmake_autorcc E:/Dev/Windows_App/WebBlockerCpp/build/CMakeFiles/WebBlockerApp_autogen.dir/AutoRcc_resources_EWIEGA46WW_Info.json 
 
 CMakeFiles/WebBlockerApp.dir/codegen:
 .PHONY : CMakeFiles/WebBlockerApp.dir/codegen
@@ -90,87 +90,103 @@ CMakeFiles/WebBlockerApp.dir/WebBlockerApp_autogen/mocs_compilation.cpp.obj: CMa
 CMakeFiles/WebBlockerApp.dir/WebBlockerApp_autogen/mocs_compilation.cpp.obj: CMakeFiles/WebBlockerApp.dir/includes_CXX.rsp
 CMakeFiles/WebBlockerApp.dir/WebBlockerApp_autogen/mocs_compilation.cpp.obj: WebBlockerApp_autogen/mocs_compilation.cpp
 CMakeFiles/WebBlockerApp.dir/WebBlockerApp_autogen/mocs_compilation.cpp.obj: CMakeFiles/WebBlockerApp.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=G:\Dev\Windows_App\WebBlockerCpp\build\CMakeFiles --progress-num=$(CMAKE_PROGRESS_3) "Building CXX object CMakeFiles/WebBlockerApp.dir/WebBlockerApp_autogen/mocs_compilation.cpp.obj"
-	C:\Qt\Tools\mingw1310_64\bin\c++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/WebBlockerApp.dir/WebBlockerApp_autogen/mocs_compilation.cpp.obj -MF CMakeFiles\WebBlockerApp.dir\WebBlockerApp_autogen\mocs_compilation.cpp.obj.d -o CMakeFiles\WebBlockerApp.dir\WebBlockerApp_autogen\mocs_compilation.cpp.obj -c G:\Dev\Windows_App\WebBlockerCpp\build\WebBlockerApp_autogen\mocs_compilation.cpp
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=E:\Dev\Windows_App\WebBlockerCpp\build\CMakeFiles --progress-num=$(CMAKE_PROGRESS_3) "Building CXX object CMakeFiles/WebBlockerApp.dir/WebBlockerApp_autogen/mocs_compilation.cpp.obj"
+	C:\Qt\Tools\mingw1310_64\bin\c++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/WebBlockerApp.dir/WebBlockerApp_autogen/mocs_compilation.cpp.obj -MF CMakeFiles\WebBlockerApp.dir\WebBlockerApp_autogen\mocs_compilation.cpp.obj.d -o CMakeFiles\WebBlockerApp.dir\WebBlockerApp_autogen\mocs_compilation.cpp.obj -c E:\Dev\Windows_App\WebBlockerCpp\build\WebBlockerApp_autogen\mocs_compilation.cpp
 
 CMakeFiles/WebBlockerApp.dir/WebBlockerApp_autogen/mocs_compilation.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/WebBlockerApp.dir/WebBlockerApp_autogen/mocs_compilation.cpp.i"
-	C:\Qt\Tools\mingw1310_64\bin\c++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E G:\Dev\Windows_App\WebBlockerCpp\build\WebBlockerApp_autogen\mocs_compilation.cpp > CMakeFiles\WebBlockerApp.dir\WebBlockerApp_autogen\mocs_compilation.cpp.i
+	C:\Qt\Tools\mingw1310_64\bin\c++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E E:\Dev\Windows_App\WebBlockerCpp\build\WebBlockerApp_autogen\mocs_compilation.cpp > CMakeFiles\WebBlockerApp.dir\WebBlockerApp_autogen\mocs_compilation.cpp.i
 
 CMakeFiles/WebBlockerApp.dir/WebBlockerApp_autogen/mocs_compilation.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/WebBlockerApp.dir/WebBlockerApp_autogen/mocs_compilation.cpp.s"
-	C:\Qt\Tools\mingw1310_64\bin\c++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S G:\Dev\Windows_App\WebBlockerCpp\build\WebBlockerApp_autogen\mocs_compilation.cpp -o CMakeFiles\WebBlockerApp.dir\WebBlockerApp_autogen\mocs_compilation.cpp.s
+	C:\Qt\Tools\mingw1310_64\bin\c++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S E:\Dev\Windows_App\WebBlockerCpp\build\WebBlockerApp_autogen\mocs_compilation.cpp -o CMakeFiles\WebBlockerApp.dir\WebBlockerApp_autogen\mocs_compilation.cpp.s
 
 CMakeFiles/WebBlockerApp.dir/main.cpp.obj: CMakeFiles/WebBlockerApp.dir/flags.make
 CMakeFiles/WebBlockerApp.dir/main.cpp.obj: CMakeFiles/WebBlockerApp.dir/includes_CXX.rsp
-CMakeFiles/WebBlockerApp.dir/main.cpp.obj: G:/Dev/Windows_App/WebBlockerCpp/main.cpp
+CMakeFiles/WebBlockerApp.dir/main.cpp.obj: E:/Dev/Windows_App/WebBlockerCpp/main.cpp
 CMakeFiles/WebBlockerApp.dir/main.cpp.obj: CMakeFiles/WebBlockerApp.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=G:\Dev\Windows_App\WebBlockerCpp\build\CMakeFiles --progress-num=$(CMAKE_PROGRESS_4) "Building CXX object CMakeFiles/WebBlockerApp.dir/main.cpp.obj"
-	C:\Qt\Tools\mingw1310_64\bin\c++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/WebBlockerApp.dir/main.cpp.obj -MF CMakeFiles\WebBlockerApp.dir\main.cpp.obj.d -o CMakeFiles\WebBlockerApp.dir\main.cpp.obj -c G:\Dev\Windows_App\WebBlockerCpp\main.cpp
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=E:\Dev\Windows_App\WebBlockerCpp\build\CMakeFiles --progress-num=$(CMAKE_PROGRESS_4) "Building CXX object CMakeFiles/WebBlockerApp.dir/main.cpp.obj"
+	C:\Qt\Tools\mingw1310_64\bin\c++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/WebBlockerApp.dir/main.cpp.obj -MF CMakeFiles\WebBlockerApp.dir\main.cpp.obj.d -o CMakeFiles\WebBlockerApp.dir\main.cpp.obj -c E:\Dev\Windows_App\WebBlockerCpp\main.cpp
 
 CMakeFiles/WebBlockerApp.dir/main.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/WebBlockerApp.dir/main.cpp.i"
-	C:\Qt\Tools\mingw1310_64\bin\c++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E G:\Dev\Windows_App\WebBlockerCpp\main.cpp > CMakeFiles\WebBlockerApp.dir\main.cpp.i
+	C:\Qt\Tools\mingw1310_64\bin\c++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E E:\Dev\Windows_App\WebBlockerCpp\main.cpp > CMakeFiles\WebBlockerApp.dir\main.cpp.i
 
 CMakeFiles/WebBlockerApp.dir/main.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/WebBlockerApp.dir/main.cpp.s"
-	C:\Qt\Tools\mingw1310_64\bin\c++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S G:\Dev\Windows_App\WebBlockerCpp\main.cpp -o CMakeFiles\WebBlockerApp.dir\main.cpp.s
+	C:\Qt\Tools\mingw1310_64\bin\c++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S E:\Dev\Windows_App\WebBlockerCpp\main.cpp -o CMakeFiles\WebBlockerApp.dir\main.cpp.s
 
 CMakeFiles/WebBlockerApp.dir/MainWindow.cpp.obj: CMakeFiles/WebBlockerApp.dir/flags.make
 CMakeFiles/WebBlockerApp.dir/MainWindow.cpp.obj: CMakeFiles/WebBlockerApp.dir/includes_CXX.rsp
-CMakeFiles/WebBlockerApp.dir/MainWindow.cpp.obj: G:/Dev/Windows_App/WebBlockerCpp/MainWindow.cpp
+CMakeFiles/WebBlockerApp.dir/MainWindow.cpp.obj: E:/Dev/Windows_App/WebBlockerCpp/MainWindow.cpp
 CMakeFiles/WebBlockerApp.dir/MainWindow.cpp.obj: CMakeFiles/WebBlockerApp.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=G:\Dev\Windows_App\WebBlockerCpp\build\CMakeFiles --progress-num=$(CMAKE_PROGRESS_5) "Building CXX object CMakeFiles/WebBlockerApp.dir/MainWindow.cpp.obj"
-	C:\Qt\Tools\mingw1310_64\bin\c++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/WebBlockerApp.dir/MainWindow.cpp.obj -MF CMakeFiles\WebBlockerApp.dir\MainWindow.cpp.obj.d -o CMakeFiles\WebBlockerApp.dir\MainWindow.cpp.obj -c G:\Dev\Windows_App\WebBlockerCpp\MainWindow.cpp
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=E:\Dev\Windows_App\WebBlockerCpp\build\CMakeFiles --progress-num=$(CMAKE_PROGRESS_5) "Building CXX object CMakeFiles/WebBlockerApp.dir/MainWindow.cpp.obj"
+	C:\Qt\Tools\mingw1310_64\bin\c++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/WebBlockerApp.dir/MainWindow.cpp.obj -MF CMakeFiles\WebBlockerApp.dir\MainWindow.cpp.obj.d -o CMakeFiles\WebBlockerApp.dir\MainWindow.cpp.obj -c E:\Dev\Windows_App\WebBlockerCpp\MainWindow.cpp
 
 CMakeFiles/WebBlockerApp.dir/MainWindow.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/WebBlockerApp.dir/MainWindow.cpp.i"
-	C:\Qt\Tools\mingw1310_64\bin\c++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E G:\Dev\Windows_App\WebBlockerCpp\MainWindow.cpp > CMakeFiles\WebBlockerApp.dir\MainWindow.cpp.i
+	C:\Qt\Tools\mingw1310_64\bin\c++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E E:\Dev\Windows_App\WebBlockerCpp\MainWindow.cpp > CMakeFiles\WebBlockerApp.dir\MainWindow.cpp.i
 
 CMakeFiles/WebBlockerApp.dir/MainWindow.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/WebBlockerApp.dir/MainWindow.cpp.s"
-	C:\Qt\Tools\mingw1310_64\bin\c++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S G:\Dev\Windows_App\WebBlockerCpp\MainWindow.cpp -o CMakeFiles\WebBlockerApp.dir\MainWindow.cpp.s
+	C:\Qt\Tools\mingw1310_64\bin\c++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S E:\Dev\Windows_App\WebBlockerCpp\MainWindow.cpp -o CMakeFiles\WebBlockerApp.dir\MainWindow.cpp.s
+
+CMakeFiles/WebBlockerApp.dir/KeywordSyncService.cpp.obj: CMakeFiles/WebBlockerApp.dir/flags.make
+CMakeFiles/WebBlockerApp.dir/KeywordSyncService.cpp.obj: CMakeFiles/WebBlockerApp.dir/includes_CXX.rsp
+CMakeFiles/WebBlockerApp.dir/KeywordSyncService.cpp.obj: E:/Dev/Windows_App/WebBlockerCpp/KeywordSyncService.cpp
+CMakeFiles/WebBlockerApp.dir/KeywordSyncService.cpp.obj: CMakeFiles/WebBlockerApp.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=E:\Dev\Windows_App\WebBlockerCpp\build\CMakeFiles --progress-num=$(CMAKE_PROGRESS_6) "Building CXX object CMakeFiles/WebBlockerApp.dir/KeywordSyncService.cpp.obj"
+	C:\Qt\Tools\mingw1310_64\bin\c++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/WebBlockerApp.dir/KeywordSyncService.cpp.obj -MF CMakeFiles\WebBlockerApp.dir\KeywordSyncService.cpp.obj.d -o CMakeFiles\WebBlockerApp.dir\KeywordSyncService.cpp.obj -c E:\Dev\Windows_App\WebBlockerCpp\KeywordSyncService.cpp
+
+CMakeFiles/WebBlockerApp.dir/KeywordSyncService.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/WebBlockerApp.dir/KeywordSyncService.cpp.i"
+	C:\Qt\Tools\mingw1310_64\bin\c++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E E:\Dev\Windows_App\WebBlockerCpp\KeywordSyncService.cpp > CMakeFiles\WebBlockerApp.dir\KeywordSyncService.cpp.i
+
+CMakeFiles/WebBlockerApp.dir/KeywordSyncService.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/WebBlockerApp.dir/KeywordSyncService.cpp.s"
+	C:\Qt\Tools\mingw1310_64\bin\c++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S E:\Dev\Windows_App\WebBlockerCpp\KeywordSyncService.cpp -o CMakeFiles\WebBlockerApp.dir\KeywordSyncService.cpp.s
 
 CMakeFiles/WebBlockerApp.dir/MonitorThread.cpp.obj: CMakeFiles/WebBlockerApp.dir/flags.make
 CMakeFiles/WebBlockerApp.dir/MonitorThread.cpp.obj: CMakeFiles/WebBlockerApp.dir/includes_CXX.rsp
-CMakeFiles/WebBlockerApp.dir/MonitorThread.cpp.obj: G:/Dev/Windows_App/WebBlockerCpp/MonitorThread.cpp
+CMakeFiles/WebBlockerApp.dir/MonitorThread.cpp.obj: E:/Dev/Windows_App/WebBlockerCpp/MonitorThread.cpp
 CMakeFiles/WebBlockerApp.dir/MonitorThread.cpp.obj: CMakeFiles/WebBlockerApp.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=G:\Dev\Windows_App\WebBlockerCpp\build\CMakeFiles --progress-num=$(CMAKE_PROGRESS_6) "Building CXX object CMakeFiles/WebBlockerApp.dir/MonitorThread.cpp.obj"
-	C:\Qt\Tools\mingw1310_64\bin\c++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/WebBlockerApp.dir/MonitorThread.cpp.obj -MF CMakeFiles\WebBlockerApp.dir\MonitorThread.cpp.obj.d -o CMakeFiles\WebBlockerApp.dir\MonitorThread.cpp.obj -c G:\Dev\Windows_App\WebBlockerCpp\MonitorThread.cpp
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=E:\Dev\Windows_App\WebBlockerCpp\build\CMakeFiles --progress-num=$(CMAKE_PROGRESS_7) "Building CXX object CMakeFiles/WebBlockerApp.dir/MonitorThread.cpp.obj"
+	C:\Qt\Tools\mingw1310_64\bin\c++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/WebBlockerApp.dir/MonitorThread.cpp.obj -MF CMakeFiles\WebBlockerApp.dir\MonitorThread.cpp.obj.d -o CMakeFiles\WebBlockerApp.dir\MonitorThread.cpp.obj -c E:\Dev\Windows_App\WebBlockerCpp\MonitorThread.cpp
 
 CMakeFiles/WebBlockerApp.dir/MonitorThread.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/WebBlockerApp.dir/MonitorThread.cpp.i"
-	C:\Qt\Tools\mingw1310_64\bin\c++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E G:\Dev\Windows_App\WebBlockerCpp\MonitorThread.cpp > CMakeFiles\WebBlockerApp.dir\MonitorThread.cpp.i
+	C:\Qt\Tools\mingw1310_64\bin\c++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E E:\Dev\Windows_App\WebBlockerCpp\MonitorThread.cpp > CMakeFiles\WebBlockerApp.dir\MonitorThread.cpp.i
 
 CMakeFiles/WebBlockerApp.dir/MonitorThread.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/WebBlockerApp.dir/MonitorThread.cpp.s"
-	C:\Qt\Tools\mingw1310_64\bin\c++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S G:\Dev\Windows_App\WebBlockerCpp\MonitorThread.cpp -o CMakeFiles\WebBlockerApp.dir\MonitorThread.cpp.s
+	C:\Qt\Tools\mingw1310_64\bin\c++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S E:\Dev\Windows_App\WebBlockerCpp\MonitorThread.cpp -o CMakeFiles\WebBlockerApp.dir\MonitorThread.cpp.s
 
 CMakeFiles/WebBlockerApp.dir/app_icon.rc.obj: CMakeFiles/WebBlockerApp.dir/flags.make
-CMakeFiles/WebBlockerApp.dir/app_icon.rc.obj: G:/Dev/Windows_App/WebBlockerCpp/app_icon.rc
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=G:\Dev\Windows_App\WebBlockerCpp\build\CMakeFiles --progress-num=$(CMAKE_PROGRESS_7) "Building RC object CMakeFiles/WebBlockerApp.dir/app_icon.rc.obj"
-	C:\Qt\Tools\mingw1310_64\bin\windres.exe -O coff $(RC_DEFINES) $(RC_INCLUDES) $(RC_FLAGS) G:\Dev\Windows_App\WebBlockerCpp\app_icon.rc CMakeFiles\WebBlockerApp.dir\app_icon.rc.obj
+CMakeFiles/WebBlockerApp.dir/app_icon.rc.obj: E:/Dev/Windows_App/WebBlockerCpp/app_icon.rc
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=E:\Dev\Windows_App\WebBlockerCpp\build\CMakeFiles --progress-num=$(CMAKE_PROGRESS_8) "Building RC object CMakeFiles/WebBlockerApp.dir/app_icon.rc.obj"
+	C:\Qt\Tools\mingw1310_64\bin\windres.exe -O coff $(RC_DEFINES) $(RC_INCLUDES) $(RC_FLAGS) E:\Dev\Windows_App\WebBlockerCpp\app_icon.rc CMakeFiles\WebBlockerApp.dir\app_icon.rc.obj
 
 CMakeFiles/WebBlockerApp.dir/WebBlockerApp_autogen/EWIEGA46WW/qrc_resources.cpp.obj: CMakeFiles/WebBlockerApp.dir/flags.make
 CMakeFiles/WebBlockerApp.dir/WebBlockerApp_autogen/EWIEGA46WW/qrc_resources.cpp.obj: CMakeFiles/WebBlockerApp.dir/includes_CXX.rsp
 CMakeFiles/WebBlockerApp.dir/WebBlockerApp_autogen/EWIEGA46WW/qrc_resources.cpp.obj: WebBlockerApp_autogen/EWIEGA46WW/qrc_resources.cpp
 CMakeFiles/WebBlockerApp.dir/WebBlockerApp_autogen/EWIEGA46WW/qrc_resources.cpp.obj: CMakeFiles/WebBlockerApp.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=G:\Dev\Windows_App\WebBlockerCpp\build\CMakeFiles --progress-num=$(CMAKE_PROGRESS_8) "Building CXX object CMakeFiles/WebBlockerApp.dir/WebBlockerApp_autogen/EWIEGA46WW/qrc_resources.cpp.obj"
-	C:\Qt\Tools\mingw1310_64\bin\c++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/WebBlockerApp.dir/WebBlockerApp_autogen/EWIEGA46WW/qrc_resources.cpp.obj -MF CMakeFiles\WebBlockerApp.dir\WebBlockerApp_autogen\EWIEGA46WW\qrc_resources.cpp.obj.d -o CMakeFiles\WebBlockerApp.dir\WebBlockerApp_autogen\EWIEGA46WW\qrc_resources.cpp.obj -c G:\Dev\Windows_App\WebBlockerCpp\build\WebBlockerApp_autogen\EWIEGA46WW\qrc_resources.cpp
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=E:\Dev\Windows_App\WebBlockerCpp\build\CMakeFiles --progress-num=$(CMAKE_PROGRESS_9) "Building CXX object CMakeFiles/WebBlockerApp.dir/WebBlockerApp_autogen/EWIEGA46WW/qrc_resources.cpp.obj"
+	C:\Qt\Tools\mingw1310_64\bin\c++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/WebBlockerApp.dir/WebBlockerApp_autogen/EWIEGA46WW/qrc_resources.cpp.obj -MF CMakeFiles\WebBlockerApp.dir\WebBlockerApp_autogen\EWIEGA46WW\qrc_resources.cpp.obj.d -o CMakeFiles\WebBlockerApp.dir\WebBlockerApp_autogen\EWIEGA46WW\qrc_resources.cpp.obj -c E:\Dev\Windows_App\WebBlockerCpp\build\WebBlockerApp_autogen\EWIEGA46WW\qrc_resources.cpp
 
 CMakeFiles/WebBlockerApp.dir/WebBlockerApp_autogen/EWIEGA46WW/qrc_resources.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/WebBlockerApp.dir/WebBlockerApp_autogen/EWIEGA46WW/qrc_resources.cpp.i"
-	C:\Qt\Tools\mingw1310_64\bin\c++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E G:\Dev\Windows_App\WebBlockerCpp\build\WebBlockerApp_autogen\EWIEGA46WW\qrc_resources.cpp > CMakeFiles\WebBlockerApp.dir\WebBlockerApp_autogen\EWIEGA46WW\qrc_resources.cpp.i
+	C:\Qt\Tools\mingw1310_64\bin\c++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E E:\Dev\Windows_App\WebBlockerCpp\build\WebBlockerApp_autogen\EWIEGA46WW\qrc_resources.cpp > CMakeFiles\WebBlockerApp.dir\WebBlockerApp_autogen\EWIEGA46WW\qrc_resources.cpp.i
 
 CMakeFiles/WebBlockerApp.dir/WebBlockerApp_autogen/EWIEGA46WW/qrc_resources.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/WebBlockerApp.dir/WebBlockerApp_autogen/EWIEGA46WW/qrc_resources.cpp.s"
-	C:\Qt\Tools\mingw1310_64\bin\c++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S G:\Dev\Windows_App\WebBlockerCpp\build\WebBlockerApp_autogen\EWIEGA46WW\qrc_resources.cpp -o CMakeFiles\WebBlockerApp.dir\WebBlockerApp_autogen\EWIEGA46WW\qrc_resources.cpp.s
+	C:\Qt\Tools\mingw1310_64\bin\c++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S E:\Dev\Windows_App\WebBlockerCpp\build\WebBlockerApp_autogen\EWIEGA46WW\qrc_resources.cpp -o CMakeFiles\WebBlockerApp.dir\WebBlockerApp_autogen\EWIEGA46WW\qrc_resources.cpp.s
 
 # Object files for target WebBlockerApp
 WebBlockerApp_OBJECTS = \
 "CMakeFiles/WebBlockerApp.dir/WebBlockerApp_autogen/mocs_compilation.cpp.obj" \
 "CMakeFiles/WebBlockerApp.dir/main.cpp.obj" \
 "CMakeFiles/WebBlockerApp.dir/MainWindow.cpp.obj" \
+"CMakeFiles/WebBlockerApp.dir/KeywordSyncService.cpp.obj" \
 "CMakeFiles/WebBlockerApp.dir/MonitorThread.cpp.obj" \
 "CMakeFiles/WebBlockerApp.dir/app_icon.rc.obj" \
 "CMakeFiles/WebBlockerApp.dir/WebBlockerApp_autogen/EWIEGA46WW/qrc_resources.cpp.obj"
@@ -181,6 +197,7 @@ WebBlockerApp_EXTERNAL_OBJECTS =
 WebBlockerApp.exe: CMakeFiles/WebBlockerApp.dir/WebBlockerApp_autogen/mocs_compilation.cpp.obj
 WebBlockerApp.exe: CMakeFiles/WebBlockerApp.dir/main.cpp.obj
 WebBlockerApp.exe: CMakeFiles/WebBlockerApp.dir/MainWindow.cpp.obj
+WebBlockerApp.exe: CMakeFiles/WebBlockerApp.dir/KeywordSyncService.cpp.obj
 WebBlockerApp.exe: CMakeFiles/WebBlockerApp.dir/MonitorThread.cpp.obj
 WebBlockerApp.exe: CMakeFiles/WebBlockerApp.dir/app_icon.rc.obj
 WebBlockerApp.exe: CMakeFiles/WebBlockerApp.dir/WebBlockerApp_autogen/EWIEGA46WW/qrc_resources.cpp.obj
@@ -193,7 +210,7 @@ WebBlockerApp.exe: C:/Qt/6.10.2/mingw_64/lib/libQt6EntryPoint.a
 WebBlockerApp.exe: CMakeFiles/WebBlockerApp.dir/linkLibs.rsp
 WebBlockerApp.exe: CMakeFiles/WebBlockerApp.dir/objects1.rsp
 WebBlockerApp.exe: CMakeFiles/WebBlockerApp.dir/link.txt
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --bold --progress-dir=G:\Dev\Windows_App\WebBlockerCpp\build\CMakeFiles --progress-num=$(CMAKE_PROGRESS_9) "Linking CXX executable WebBlockerApp.exe"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --bold --progress-dir=E:\Dev\Windows_App\WebBlockerCpp\build\CMakeFiles --progress-num=$(CMAKE_PROGRESS_10) "Linking CXX executable WebBlockerApp.exe"
 	$(CMAKE_COMMAND) -E cmake_link_script CMakeFiles\WebBlockerApp.dir\link.txt --verbose=$(VERBOSE)
 
 # Rule to build all files generated by this target.
@@ -206,6 +223,6 @@ CMakeFiles/WebBlockerApp.dir/clean:
 
 CMakeFiles/WebBlockerApp.dir/depend: WebBlockerApp_autogen/EWIEGA46WW/qrc_resources.cpp
 CMakeFiles/WebBlockerApp.dir/depend: WebBlockerApp_autogen/timestamp
-	$(CMAKE_COMMAND) -E cmake_depends "MinGW Makefiles" G:\Dev\Windows_App\WebBlockerCpp G:\Dev\Windows_App\WebBlockerCpp G:\Dev\Windows_App\WebBlockerCpp\build G:\Dev\Windows_App\WebBlockerCpp\build G:\Dev\Windows_App\WebBlockerCpp\build\CMakeFiles\WebBlockerApp.dir\DependInfo.cmake "--color=$(COLOR)" WebBlockerApp
+	$(CMAKE_COMMAND) -E cmake_depends "MinGW Makefiles" E:\Dev\Windows_App\WebBlockerCpp E:\Dev\Windows_App\WebBlockerCpp E:\Dev\Windows_App\WebBlockerCpp\build E:\Dev\Windows_App\WebBlockerCpp\build E:\Dev\Windows_App\WebBlockerCpp\build\CMakeFiles\WebBlockerApp.dir\DependInfo.cmake "--color=$(COLOR)" WebBlockerApp
 .PHONY : CMakeFiles/WebBlockerApp.dir/depend
 
